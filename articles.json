@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-11-29T00:16:31.900Z",
+ "updated": "2026-11-29T00:16:39.217Z",
  "items": [
   {
    "id": "je-gar-timi-sarwajanik-prem-ra-wiyogako-bhawanatmak-katha",
@@ -112,32 +112,6 @@
     "Song"
    ],
    "readMins": 1,
-   "static": true,
-   "json": true,
-   "noAds": false
-  },
-  {
-   "id": "story-2026-09-28-3",
-   "type": "article",
-   "title": "हिमालको पीडा, समुद्रको चिन्ता: राष्ट्रसंघमा नेपालको ‘सगरमाथादेखि समुद्रसम्म’ अभियान",
-   "summary": "हिमालमा पग्लिँदो हिउँ र समुद्रमा बढ्दो पानीलाई एउटै जलवायु संकटका दुई पाटाका रूपमा प्रस्तुत गर्दै नेपालले संयुक्त राष्ट्रसंघमा ‘सगरमाथादेखि समुद्रसम्म’ अभियान अघि सारेको छ। यो अभियान अघि सारिँदै गर्दा नेपालमै फेरि बाढीपहिरोले दर्जनौँको ज्यान लिएको छ, जसले यो संकट कति नजिक छ भन्ने देखाएको छ।",
-   "show": "",
-   "category": "news",
-   "author": "Kiran Khanal",
-   "image": "media/2026/09/story-main-mulaohqq.jpg",
-   "imageAlt": "",
-   "imageCaption": "",
-   "video": "",
-   "link": "",
-   "date": "2026-09-28T13:36:00.000Z",
-   "updated": "2026-09-29T13:56:23.816Z",
-   "featured": false,
-   "breaking": false,
-   "status": "published",
-   "tags": [
-    "Climate Change"
-   ],
-   "readMins": 2,
    "static": true,
    "json": true,
    "noAds": false
