@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-11-29T00:16:05.159Z",
+ "updated": "2026-11-29T00:16:13.775Z",
  "items": [
   {
    "id": "je-gar-timi-sarwajanik-prem-ra-wiyogako-bhawanatmak-katha",
@@ -112,30 +112,6 @@
     "Song"
    ],
    "readMins": 1,
-   "static": true,
-   "json": true,
-   "noAds": false
-  },
-  {
-   "id": "pararashtramantri-shishir-khanalako-astreliya-bhraman-badhi-jalawayu-r",
-   "type": "article",
-   "title": "परराष्ट्रमन्त्री शिशिर खनालको अस्ट्रेलिया भ्रमण: बाढी, जलवायु र जलविद्युत्मा नयाँ साझेदारीको सम्भावना",
-   "summary": "परराष्ट्रमन्त्री शिशिर खनाल अक्टोबर ८ मा अस्ट्रेलियाकी विदेशमन्त्री पेनी वोङसँग भेटवार्ता गर्दैछन्। प्रधानमन्त्री बालेन्द्र शाहको राष्ट्रसंघ सम्बोधनले जलवायु न्यायमा विश्वको ध्यान खिचेपछि हुन लागेको यो भ्रमणले नेपाल–अस्ट्रेलिया सम्बन्धलाई नयाँ दिशा दिन सक्छ।",
-   "show": "",
-   "category": "news",
-   "author": "Kiran Khanal",
-   "image": "media/2026/10/pararashtramantri-shishir-khanalako-astr-main-mupjg2br.jpg",
-   "imageAlt": "परराष्ट्रमन्त्री शिशिर खनाल र अस्ट्रेलियाकी विदेशमन्त्री पेनी वोङ सेप्टेम्बर २५ मा न्यूयोर्कमा राष्ट्रसंघ महासभाका क्रममा भेटवार्ता गर्दै। दुवैबीच अब अक्टोबर ८ मा अस्ट्रेलियामा फेरि भेट हुँदैछ।",
-   "imageCaption": "",
-   "video": "",
-   "link": "",
-   "date": "2026-10-01T12:55:00.000Z",
-   "updated": "2026-10-04T10:40:11.330Z",
-   "featured": false,
-   "breaking": false,
-   "status": "published",
-   "tags": [],
-   "readMins": 3,
    "static": true,
    "json": true,
    "noAds": false
